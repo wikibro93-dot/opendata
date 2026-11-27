@@ -1,0 +1,6 @@
+{
+  "name": "OpenData - Contribute-to-Earn Crowdsourcing & Tokenomics",
+  "description": "Decentralized Contribute-to-Earn data crowdsourcing platform with Chrome Extension, Mobile PWA, anti-fraud AI layer, and real-time tokenomics engine.",
+  "requestFramePermissions": ["microphone", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
